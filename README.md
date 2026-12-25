@@ -23,7 +23,7 @@
 6. 原画下载——系统选目录（TF 卡可用）或手动路径，文件名清洗查重名，断点续传与完整性校验，授权失效明说重授权。
 7. 在线更新——启动静默查新版，多路渠道分片并行下载全速显进度，校验包名 / 版本 / 签名后弹系统安装，可稍后、可忽略此版本。
 8. 一键反馈——账号页入口，日志预览打码、点发送才联网，结果明说编号或失败原因。
-9. 主题——极系列七套小极主题，内核与臻彩开关在账号页。
+9. 主题——小极七套主题，内核与臻彩开关在账号页。
 
 ## 下载
 
@@ -61,13 +61,6 @@ cd jibo-i
 - 小果影视（站源模块形态参考）https://github.com/Xanerix/guoapp
 - iwrqk、LoveIwara、IwaraM（同类客户端形态参考）https://github.com/iwrqk/iwrqk https://github.com/FoxSensei001/LoveIwara https://github.com/Amatsuki-Ichika/IwaraM
 
-## 极系列
-
-- 极播（本地 / NAS 播放器）https://github.com/xiyanwanjiaa/jibo-player
-- 极播 TV 版 https://github.com/xiyanwanjiaa/jibo-tv
-- 极播直播 https://github.com/xiyanwanjiaa/jibo-live
-- 极清（Windows 磁盘清理）https://github.com/xiyanwanjiaa/jiqing
-- 极调（调度管理器）https://github.com/xiyanwanjiaa/jitiao
 
 ## 许可证
 
